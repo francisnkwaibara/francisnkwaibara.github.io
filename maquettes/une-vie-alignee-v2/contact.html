@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>À propos et contact · Une vie alignée</title>
+<meta name="description" content="Qui est Emma, ses valeurs, et comment la contacter pour un accompagnement ou une collaboration.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4A1428">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%234A1428'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='42' font-style='italic' fill='%23E9B4CA' text-anchor='middle'%3Ea%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css?v=20261128b">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-page="contact">
+<a class="skip" href="#main">Aller au contenu</a>
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="section s-blush">
+    <div class="wrap about">
+      <div class="about-photo"><div class="ph" role="img" aria-label="Photo d’Emma"><span>Photo d’Emma</span></div></div>
+      <div class="about-text">
+        <span class="eyebrow">À propos</span>
+        <h1>Moi, c’est <em>Emma.</em></h1>
+        <p class="lead">Pendant longtemps, j’ai coché toutes les cases sans vraiment me sentir à ma place. Le jour où j’ai commencé à écouter ce qui comptait pour moi, beaucoup de choses ont changé.</p>
+        <p>J’ai créé « Une vie alignée » pour partager ce chemin : les outils qui m’ont aidée, mes routines, mes doutes aussi. Sur Instagram, je publie chaque semaine des conseils simples et concrets. Ici, tu retrouves tout au même endroit, et tu peux aller plus loin avec moi.</p>
+        <p>Je crois qu’on n’a pas besoin d’une vie parfaite, mais d’une vie qui nous ressemble.</p>
+        <div class="values"><span>Authenticité</span><span>Douceur</span><span>Liberté</span><span>Bienveillance</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="checker"></div>
+
+  <section class="section s-plum" aria-labelledby="contact-title">
+    <div class="wrap contact">
+      <div class="contact-info">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contact-title">On en <em>parle ?</em></h2>
+        <p class="lead">Une question sur un accompagnement, une collaboration ou un partenariat ? Écris-moi, je réponds personnellement à chaque message.</p>
+        <div class="contact-links">
+          <a data-insta target="_blank" rel="noopener"><span>Instagram · <span data-handle></span></span><span data-icon="out"></span></a>
+          <a data-email href="#">email<span data-icon="arrow"></span></a>
+        </div>
+      </div>
+
+      <div class="card-form">
+        <h3>Écris-moi</h3>
+        <p>Je te réponds sous 48 h.</p>
+        <form class="form-grid" id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="site-web" novalidate>
+          <input type="hidden" name="form-name" value="contact">
+          <p class="hp"><label>Ne pas remplir <input name="site-web" tabindex="-1" autocomplete="off"></label></p>
+          <div class="field"><label for="c-nom">Prénom</label><input id="c-nom" name="nom" type="text" autocomplete="given-name" required></div>
+          <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field field--full">
+            <label for="c-sujet">Sujet</label>
+            <select id="c-sujet" name="sujet">
+              <option>Accompagnement</option>
+              <option>Produit digital</option>
+              <option>Le Cercle VIP</option>
+              <option>Collaboration ou partenariat</option>
+              <option>Autre</option>
+            </select>
+          </div>
+          <div class="field field--full"><label for="c-msg">Message</label><textarea id="c-msg" name="message" required></textarea></div>
+          <div class="field--full">
+            <button class="pill pill-plum" type="submit">Envoyer <span data-icon="arrow"></span></button>
+            <p class="form-msg" role="status"></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/data.js?v=20261128b"></script>
+<script src="js/main.js?v=20261128b"></script>
+</body>
+</html>
