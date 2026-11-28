@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Le Cercle, espace VIP · Une vie alignée</title>
+<meta name="description" content="Le Cercle : la plateforme privée d’Emma. Lives mensuels, replays, programmes et communauté.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F7F2EB">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23A4583A'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' font-style='italic' fill='%23FFFCF8' text-anchor='middle'%3Ea%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap">
+<link rel="stylesheet" href="css/style.css?v=20261128">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-page="vip">
+<a class="skip" href="#main">Aller au contenu</a>
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="vip-hero">
+    <div class="wrap">
+      <p class="eyebrow">Espace VIP</p>
+      <h1>Le <em>Cercle</em></h1>
+      <p class="lead">Ma plateforme privée : un live par mois, tous les replays, des programmes exclusifs et une communauté bienveillante pour avancer ensemble.</p>
+      <div class="actions">
+        <a class="btn btn-clay" href="#formules">Voir les formules <span data-icon="arrow"></span></a>
+        <a class="btn btn-line" href="#demo">Visiter l’espace membre</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="inside">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow">Ce qui t’attend</p>
+          <h2 id="inside">Tout ce qu’il y a <em>à l’intérieur</em></h2>
+        </div>
+      </div>
+      <div class="perks" id="perks"></div>
+    </div>
+  </section>
+
+  <section class="section section--sand" id="demo" aria-labelledby="demo-title">
+    <div class="wrap">
+      <div class="head head--center">
+        <p class="eyebrow">Aperçu</p>
+        <h2 id="demo-title">L’espace <em>membre</em></h2>
+        <p class="lead">Entre ton prénom pour visiter la démo. Rien n’est enregistré.</p>
+      </div>
+      <div class="login">
+        <h3>Connexion</h3>
+        <p>Accède à tes lives, replays et à la communauté.</p>
+        <form id="vip-login" style="display:grid;gap:14px">
+          <div class="field"><label for="v-prenom">Prénom</label><input id="v-prenom" name="prenom" type="text" autocomplete="given-name" placeholder="Ton prénom"></div>
+          <div class="field"><label for="v-pass">Mot de passe</label><input id="v-pass" name="pass" type="password" placeholder="Pas nécessaire pour la démo"></div>
+          <button class="btn btn-clay btn-block" type="submit">Entrer dans le Cercle <span data-icon="arrow"></span></button>
+        </form>
+        <small>Pas encore membre ? <a href="#formules">Rejoindre le Cercle</a></small>
+      </div>
+      <div id="vip-app" hidden style="scroll-margin-top:96px"></div>
+    </div>
+  </section>
+
+  <section class="section" id="formules" aria-labelledby="plans-title">
+    <div class="wrap">
+      <div class="head head--center">
+        <p class="eyebrow">Formules</p>
+        <h2 id="plans-title">Rejoindre le <em>Cercle</em></h2>
+        <p class="lead">Sans engagement en mensuel. Accompagnement Alignement : l’accès au Cercle est offert.</p>
+      </div>
+      <div class="plans" id="plans"></div>
+    </div>
+  </section>
+
+  <section class="section section--paper" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="head head--center">
+        <p class="eyebrow">Questions</p>
+        <h2 id="faq-title">Questions <em>fréquentes</em></h2>
+      </div>
+      <div class="faq" id="faq"></div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/data.js?v=20261128"></script>
+<script src="js/main.js?v=20261128"></script>
+</body>
+</html>
