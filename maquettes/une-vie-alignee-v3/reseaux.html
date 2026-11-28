@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Réseaux &amp; médiathèque · Une vie alignée</title>
+<meta name="description" content="Tous les reels, vidéos, carrousels, citations et séries d’Une Vie Alignée, rangés au même endroit.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#25243F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2325243F'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23CDAF62'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&family=Noto+Serif:ital,wght@0,700;1,700&display=swap">
+<link rel="stylesheet" href="css/style.css?v=20261128">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-page="reseaux">
+<a class="skip" href="#main">Aller au contenu</a>
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="s-nuit page-hero">
+    <div class="ghost" aria-hidden="true"><span>Reels · Vidéos · Carrousels</span></div>
+    <div class="shape circle" aria-hidden="true" style="width:clamp(80px,10vw,140px);background:#CDAF62;right:10vw;top:20%"></div>
+    <div class="wrap relative">
+      <span class="eyebrow">Médiathèque &amp; réseaux</span>
+      <h1 class="big-title">Tous mes contenus, <em>au même endroit.</em></h1>
+      <p class="lead">Sur les réseaux, les publications passent vite. Ici, tu retrouves facilement une vidéo, une réflexion, un carrousel ou une série complète.</p>
+    </div>
+  </section>
+
+  <div class="damier" aria-hidden="true"></div>
+
+  <section class="section" style="padding-bottom:0" aria-labelledby="series">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="series" style="font-size:clamp(32px,3.6vw,48px)">Les <em>séries</em></h2>
+        <span class="note">Séries d’exemple</span>
+      </div>
+      <div class="grid-3">
+        <a class="series-card reveal" href="#galerie" style="background:#895303;color:#FFFDF9">
+          <span class="shape oval" aria-hidden="true" style="width:130px;height:80px;background:#25243F;right:-24px;top:24px"></span>
+          <small>Série · 5 épisodes</small><strong>Croyances limitantes</strong><em style="color:#CDAF62">Retrouver la série complète</em>
+        </a>
+        <a class="series-card reveal" href="#galerie" style="background:#FFFDF9;border:1.5px solid #CDAF62;color:#25243F">
+          <span class="shape circle" aria-hidden="true" style="width:90px;background:#CDAF62;right:24px;top:24px;opacity:.6"></span>
+          <small style="color:#895303">Série · 4 épisodes</small><strong>Apprendre à t’assumer</strong><em style="color:#895303">Retrouver la série complète</em>
+        </a>
+        <a class="series-card reveal" href="#galerie" style="background:#25243F;color:#FFFDF9">
+          <span class="shape oval" aria-hidden="true" style="width:130px;height:80px;background:#895303;right:-24px;top:24px"></span>
+          <small>Série · 6 épisodes</small><strong>Finances alignées</strong><em style="color:#CDAF62">Retrouver la série complète</em>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="galerie" aria-labelledby="galerie-titre">
+    <div class="wrap">
+      <h2 id="galerie-titre" style="font-size:clamp(32px,3.6vw,48px);margin-bottom:28px">Explorer les <em>contenus</em></h2>
+      <div class="filters">
+        <div class="chips scroll" role="group" aria-label="Filtrer par format"><span class="chips-label">Format</span><span class="chips" id="f-format"></span></div>
+        <div class="chips scroll" role="group" aria-label="Filtrer par thème"><span class="chips-label">Thème</span><span class="chips" id="f-theme"></span></div>
+        <label class="search" style="max-width:420px;flex:none">
+          <span class="sr-only">Rechercher un contenu</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input type="search" id="q" placeholder="Rechercher par mot-clé…">
+        </label>
+      </div>
+      <div class="media-grid" id="medias" aria-live="polite"></div>
+      <p class="empty" id="empty" hidden>Aucun contenu ne correspond à ta recherche.</p>
+      <p class="note" style="margin-top:40px">Contenus d’exemple : chaque fiche renverra vers la publication d’origine, avec le lecteur intégré quand la plateforme le permet.</p>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/data.js?v=20261128"></script>
+<script src="js/main.js?v=20261128"></script>
+</body>
+</html>

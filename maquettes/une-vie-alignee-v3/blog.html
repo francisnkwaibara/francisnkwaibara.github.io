@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Blog · Une vie alignée</title>
+<meta name="description" content="Réflexions, analyses, conseils et exercices autour de la connaissance de soi, de la confiance, de la résilience et de l’alignement.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#25243F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2325243F'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23CDAF62'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&family=Noto+Serif:ital,wght@0,700;1,700&display=swap">
+<link rel="stylesheet" href="css/style.css?v=20261128">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-page="blog">
+<a class="skip" href="#main">Aller au contenu</a>
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="s-nuit page-hero">
+    <div class="ghost" aria-hidden="true"><span>Lire · Comprendre · Approfondir</span></div>
+    <div class="shape oval" aria-hidden="true" style="width:clamp(160px,20vw,280px);height:clamp(100px,12vw,170px);background:#895303;right:-3vw;top:18%"></div>
+    <div class="wrap relative">
+      <span class="eyebrow">Le blog</span>
+      <h1 class="big-title">Lire, comprendre et <em>approfondir.</em></h1>
+      <p class="lead">Des réflexions, des analyses, des conseils pratiques et des exercices pour aller plus loin que les formats courts des réseaux.</p>
+    </div>
+  </section>
+
+  <div class="damier" aria-hidden="true"></div>
+
+  <section class="section" style="padding-top:clamp(48px,6vw,80px)">
+    <div class="wrap">
+      <div class="toolbar">
+        <div class="chips scroll" id="chips" role="group" aria-label="Filtrer par rubrique"></div>
+        <label class="search">
+          <span class="sr-only">Chercher un article</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input type="search" id="q" placeholder="Chercher un sujet…">
+        </label>
+      </div>
+
+      <a class="featured" id="featured" href="article.html">
+        <div class="ph" role="img" aria-label="Image de l’article à la une"><span class="tag">À la une</span><span class="ph-label">Image de l’article · carnet et lumière naturelle</span></div>
+        <div class="featured-body">
+          <span class="card-meta featured-meta"></span>
+          <span class="featured-title"></span>
+          <p></p>
+          <span class="ulink">Lire l’article</span>
+        </div>
+      </a>
+
+      <div class="cards" id="posts" aria-live="polite"></div>
+      <p class="empty" id="empty" hidden>Aucun article ne correspond à ta recherche.</p>
+      <p class="note" style="margin-top:40px">Articles d’exemple : titres et textes à remplacer par les vrais contenus d’Emma.</p>
+    </div>
+  </section>
+
+  <section class="section section--top0">
+    <div class="wrap">
+      <div class="news-band">
+        <span class="shape oval" aria-hidden="true" style="width:180px;height:110px;background:#25243F;right:-40px;top:-30px;flex:none"></span>
+        <div>
+          <h2>Ne manque aucune <em>réflexion.</em></h2>
+          <p>Reçois chaque nouvel article et les ressources associées.</p>
+        </div>
+        <div>
+          <form class="inline-form" data-newsletter novalidate>
+            <label class="sr-only" for="nl-blog">Ton adresse e-mail</label>
+            <input id="nl-blog" type="email" name="email" placeholder="Ton adresse e-mail" autocomplete="email">
+            <button class="btn btn-nuit" type="submit">M’inscrire</button>
+          </form>
+          <p class="form-msg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/data.js?v=20261128"></script>
+<script src="js/main.js?v=20261128"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Ressource · Boutique · Une vie alignée</title>
+<meta name="description" content="Fiche ressource Une Vie Alignée : objectif, contenu, public, caractéristiques, prix et achat sécurisé.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#25243F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2325243F'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23CDAF62'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&family=Noto+Serif:ital,wght@0,700;1,700&display=swap">
+<link rel="stylesheet" href="css/style.css?v=20261128">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-page="produit">
+<a class="skip" href="#main">Aller au contenu</a>
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="section" style="padding-top:clamp(28px,4vw,48px)">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Fil d’Ariane"><a href="index.html">Accueil</a><span aria-hidden="true">/</span><a href="boutique.html">Boutique</a><span aria-hidden="true">/</span><span aria-current="page" id="crumb"></span></nav>
+      <div class="split" style="align-items:flex-start">
+        <div>
+          <div class="gallery-main relative">
+            <span class="shape oval" aria-hidden="true" style="width:220px;height:130px;background:#895303;left:-50px;bottom:30px"></span>
+            <div id="gallery-main" class="relative" style="width:min(320px,70%);display:flex;justify-content:center"></div>
+          </div>
+          <div class="thumbs" id="thumbs" role="group" aria-label="Aperçus"></div>
+        </div>
+        <div class="buy" id="buy">
+          <span class="eyebrow" id="p-type"></span>
+          <h1 id="p-title"></h1>
+          <p class="intro" id="p-promesse"></p>
+          <p id="p-desc"></p>
+          <div class="price-row"><strong id="p-prix"></strong><span>TTC · prix à confirmer · accès immédiat</span></div>
+          <div class="actions">
+            <a class="btn btn-ocre" id="p-buy" href="#">Acheter maintenant</a>
+            <a class="btn btn-line" href="#extrait">Voir un extrait</a>
+          </div>
+          <ul class="reassure">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>Paiement sécurisé par carte</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Téléchargement juste après l’achat</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="M4 7l8 6 8-6"/></svg>Confirmation de commande par e-mail</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section s-ivoire">
+    <div class="wrap grid-3">
+      <div class="tile tile--ocre" style="min-height:300px"><span class="tile-num">01 · L’objectif</span><div class="tile-body"><h3>Ce que tu vas y gagner</h3><p id="p-objectif"></p></div></div>
+      <div class="tile tile--nuit" style="min-height:300px"><span class="tile-num">02 · Pour qui</span><div class="tile-body"><h3>Pour toi si…</h3><p id="p-pourqui"></p></div></div>
+      <div class="tile tile--ivoire" style="min-height:300px;background:var(--creme)"><span class="tile-num">03 · Le fonctionnement</span><div class="tile-body"><h3>À ton rythme</h3><p id="p-fonctionnement"></p></div></div>
+    </div>
+  </section>
+
+  <section class="section" id="extrait">
+    <div class="wrap split" style="align-items:flex-start">
+      <div>
+        <span class="eyebrow">Le contenu</span>
+        <h2 style="margin-bottom:28px">Ce que tu vas y <em>trouver.</em></h2>
+        <ol class="toc" id="p-toc"></ol>
+        <p class="note" style="margin-top:16px">[Sommaire exact à fournir par Emma]</p>
+      </div>
+      <div style="flex:.8 1 340px">
+        <div class="specs">
+          <h3>Caractéristiques</h3>
+          <dl id="p-specs"></dl>
+          <a class="btn btn-nuit btn-block" href="#">Lire l’extrait gratuit</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section s-nuit" aria-labelledby="complete">
+    <div class="wrap">
+      <h2 id="complete" style="margin-bottom:40px">À compléter <em>avec…</em></h2>
+      <div class="split" id="cross" style="gap:24px"></div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/data.js?v=20261128"></script>
+<script src="js/main.js?v=20261128"></script>
+</body>
+</html>

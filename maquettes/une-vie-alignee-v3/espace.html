@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Mon espace · Le Cercle Aligné</title>
+<meta name="description" content="Ton espace membre du Cercle Aligné.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#25243F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2325243F'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23CDAF62'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&family=Noto+Serif:ital,wght@0,700;1,700&display=swap">
+<link rel="stylesheet" href="css/style.css?v=20261128">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-page="espace">
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="app-header">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Une Vie Alignée, accueil"><span class="logo-dot" aria-hidden="true" style="width:20px;height:20px"></span><span class="logo-txt"><strong style="font-size:17px">Une vie alignée</strong></span></a>
+    <span class="it">Le Cercle</span>
+    <label class="app-search">
+      <span class="sr-only">Rechercher dans le Cercle</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input type="search" placeholder="Rechercher une ressource…">
+    </label>
+    <button class="bell" type="button" aria-label="Notifications, 3 nouveautés"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><b>3</b></button>
+    <span class="me"><span class="avatar" aria-hidden="true">P</span>Prénom</span>
+  </div>
+</header>
+
+<div class="app">
+  <nav class="app-nav" id="app-nav" aria-label="Espace membre">
+    <button type="button" data-panel="accueil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5L12 4l8 6.5V20H4z"/><path d="M9.5 20v-5.5h5V20"/></svg>Mon espace</button>
+    <button type="button" data-panel="bibliotheque"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20"/></svg>Bibliothèque VIP</button>
+    <button type="button" data-panel="parcours"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c4-1 3-6 7-7s4-6 7-7"/><circle cx="5" cy="19" r="1.6"/><circle cx="19" cy="5" r="1.6"/></svg>Parcours &amp; challenges</button>
+    <button type="button" data-panel="communaute"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 15a2 2 0 0 1-2 2H8l-4 4V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z"/></svg>Communauté</button>
+    <button type="button" data-panel="rendezvous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Rendez-vous</button>
+    <button type="button" data-panel="journal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h10l3 3v14H6z"/><path d="M9.5 11h6M9.5 15h6"/></svg>Journal d’alignement<small>Bientôt</small></button>
+  </nav>
+
+  <main class="app-main" id="main">
+
+    <section data-panel-id="accueil" class="panel-stack">
+      <div>
+        <h1>Bonjour <em>Prénom,</em></h1>
+        <p class="sub" style="margin:0">Heureuse de te retrouver dans le Cercle. Où en es-tu aujourd’hui ?</p>
+      </div>
+      <div class="live">
+        <span class="shape oval" aria-hidden="true" style="width:150px;height:90px;background:#25243F;right:-30px;top:-20px"></span>
+        <div><small>Prochain rendez-vous</small><strong>Atelier en ligne : poser tes intentions</strong><span>[Date] · [Heure] · en visio</span></div>
+        <a class="btn btn-ivoire btn-sm" href="#rendezvous" data-goto="rendezvous">M’inscrire</a>
+      </div>
+      <div class="boxes">
+        <section class="box">
+          <h2>Mes parcours en cours</h2>
+          <div class="box-row"><div class="row-head"><span>Se connaître en 5 étapes</span><span>50 %</span></div><div class="bar"><i style="width:50%"></i></div><small>Prochaine étape : repérer tes croyances limitantes</small></div>
+          <div class="box-row"><div class="row-head"><span>Challenge 21 jours : t’assumer</span><span>20 %</span></div><div class="bar"><i style="width:20%;background:#895303"></i></div><small>Jour 5 sur 21</small></div>
+        </section>
+        <section class="box">
+          <h2>Nouveautés</h2>
+          <div class="news-item"><span><strong>Nouveau carnet du mois disponible</strong><small>Bibliothèque VIP · aujourd’hui</small></span></div>
+          <div class="news-item"><span><strong>Atelier en ligne ouvert aux inscriptions</strong><small>Rendez-vous · hier</small></span></div>
+          <div class="news-item"><span><strong>Emma a publié dans Présentations</strong><small>Communauté · il y a 2 h</small></span></div>
+        </section>
+      </div>
+      <section>
+        <h2 style="font-size:22px;letter-spacing:-.02em;margin-bottom:16px">Dernières ressources ajoutées</h2>
+        <div class="res-grid">
+          <a class="res" href="#"><div class="ph" style="background:#895303"><span class="tag">PDF</span></div><strong>Fiche : mes valeurs en un coup d’œil</strong><span>Télécharger</span></a>
+          <a class="res" href="#"><div class="ph" style="background:#25243F"><span class="tag">Vidéo</span></div><strong>Atelier replay : croyances limitantes</strong><span>Regarder</span></a>
+          <a class="res" href="#"><div class="ph" style="background:#E4D3B8"><span class="tag">Carnet</span></div><strong>Carnet du mois : se recentrer</strong><span>Télécharger</span></a>
+        </div>
+      </section>
+    </section>
+
+    <section data-panel-id="bibliotheque" hidden>
+      <h1>La bibliothèque <em>VIP</em></h1>
+      <p class="sub">PDF, carnets, outils pratiques, vidéos et exercices réservés aux membres.</p>
+      <div class="chips scroll" id="biblio-filtres" role="group" aria-label="Filtrer les ressources" style="margin-bottom:24px"></div>
+      <div class="res-grid" id="biblio">
+        <a class="res" href="#" data-type="PDF"><div class="ph" style="background:#895303"><span class="tag">PDF</span></div><strong>Fiche : mes valeurs en un coup d’œil</strong><span>Télécharger</span></a>
+        <a class="res" href="#" data-type="Vidéo"><div class="ph" style="background:#25243F"><span class="tag">Vidéo</span></div><strong>Atelier replay : croyances limitantes</strong><span>Regarder</span></a>
+        <a class="res" href="#" data-type="Carnet"><div class="ph" style="background:#E4D3B8"><span class="tag">Carnet</span></div><strong>Carnet du mois : se recentrer</strong><span>Télécharger</span></a>
+        <a class="res" href="#" data-type="Outil"><div class="ph" style="background:#CDAF62"><span class="tag">Outil</span></div><strong>Modèle de planification hebdomadaire</strong><span>Ouvrir</span></a>
+        <a class="res" href="#" data-type="Exercice"><div class="ph" style="background:#EADFCF"><span class="tag">Exercice</span></div><strong>Lettre à toi dans un an</strong><span>Commencer</span></a>
+        <a class="res" href="#" data-type="Vidéo"><div class="ph" style="background:#DCCBAF"><span class="tag">Vidéo</span></div><strong>Méditation guidée : ancrage</strong><span>Regarder</span></a>
+      </div>
+    </section>
+
+    <section data-panel-id="parcours" hidden>
+      <h1>Parcours <em>&amp; challenges</em></h1>
+      <p class="sub">Des programmes par étapes pour avancer sur un objectif précis.</p>
+      <div class="boxes" style="align-items:flex-start">
+        <section class="box" style="flex:1.2 1 360px">
+          <span class="eyebrow" style="margin-bottom:6px">En cours · étape 3 sur 5</span>
+          <h2 style="font-size:26px">Se connaître en 5 étapes</h2>
+          <div class="bar" style="margin-bottom:20px"><i style="width:50%"></i></div>
+          <ul class="todo">
+            <li class="done"><span class="box-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Faire le point sur ta vie actuelle<em>Terminé</em></li>
+            <li class="done"><span class="box-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Identifier tes valeurs<em>Terminé</em></li>
+            <li class="current"><span class="box-check"></span>Repérer tes croyances limitantes<em>En cours</em></li>
+            <li><span class="box-check"></span>Révéler tes forces</li>
+            <li><span class="box-check"></span>Écrire ton intention</li>
+          </ul>
+          <a class="btn btn-nuit btn-sm" href="#" style="margin-top:22px">Reprendre l’étape 3</a>
+        </section>
+        <div style="flex:1 1 280px;min-width:0;display:flex;flex-direction:column;gap:16px">
+          <a class="path-card" href="#" style="background:#895303;color:#FFFDF9"><small>Challenge · 21 jours</small><strong>Challenge 21 jours : t’assumer</strong><span>Commencer</span></a>
+          <a class="path-card" href="#" style="background:#25243F;color:#FFFDF9"><small>Parcours · 4 étapes</small><strong>Organiser tes finances</strong><span>Commencer</span></a>
+          <a class="path-card" href="#" style="background:#FFFDF9;color:#25243F;border:1.5px solid #CDAF62"><small>Parcours · 6 étapes</small><strong>Passer à l’action</strong><span style="color:#895303">Commencer</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section data-panel-id="communaute" hidden>
+      <div class="boxes" style="align-items:flex-start">
+        <div style="flex:999 1 420px;min-width:0">
+          <h1 style="margin-bottom:18px">La <em>communauté</em></h1>
+          <div class="compose">
+            <span class="avatar" aria-hidden="true" style="width:38px;height:38px">P</span>
+            <label class="sr-only" for="new-post">Nouveau message</label>
+            <input id="new-post" type="text" placeholder="Partage une réflexion avec le Cercle…">
+            <button class="btn btn-nuit btn-sm" type="button">Publier</button>
+          </div>
+          <article class="post">
+            <div class="post-head"><span class="avatar" aria-hidden="true">E</span><span><strong>Emma</strong><span class="it">Fondatrice</span><small>Présentations · il y a 2 h</small></span></div>
+            <p>Bienvenue aux nouvelles membres ! Présentez-vous : votre prénom, et ce qui vous a amenée dans le Cercle.</p>
+            <div class="post-actions"><button type="button" aria-pressed="false" data-like="24"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7.5 3c0 5.4-7.5 10-7.5 10z"/></svg><span>24</span></button><button type="button">Répondre</button></div>
+          </article>
+          <article class="post">
+            <div class="post-head"><span class="avatar avatar--dore" aria-hidden="true">P</span><span><strong>Prénom</strong><small>Passer à l’action · il y a 5 h</small></span></div>
+            <p>J’ai terminé l’étape 2 du parcours. Écrire mes valeurs m’a fait un bien fou.</p>
+            <div class="post-actions"><button type="button" aria-pressed="false" data-like="12"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7.5 3c0 5.4-7.5 10-7.5 10z"/></svg><span>12</span></button><button type="button">Répondre</button></div>
+          </article>
+          <article class="post">
+            <div class="post-head"><span class="avatar avatar--dore" aria-hidden="true">P</span><span><strong>Prénom</strong><small>Connaissance de soi · hier</small></span></div>
+            <p>Quelqu’un a déjà essayé l’exercice de la lettre à soi dans un an ? Je ne sais pas par où commencer.</p>
+            <div class="post-actions"><button type="button" aria-pressed="false" data-like="8"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7.5 3c0 5.4-7.5 10-7.5 10z"/></svg><span>8</span></button><button type="button">Répondre</button></div>
+          </article>
+        </div>
+        <aside class="channels">
+          <h2>Espaces d’échange</h2>
+          <ul><li># Connaissance de soi</li><li># S’assumer</li><li># Passer à l’action</li><li># Finances</li><li># Présentations</li></ul>
+          <p>Espaces modérés par Emma. Charte de bienveillance à lire avant de publier.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section data-panel-id="rendezvous" hidden>
+      <h1>Les <em>rendez-vous</em></h1>
+      <p class="sub">Ateliers, rencontres en ligne et sessions collectives.</p>
+      <div>
+        <article class="event"><span class="event-date"><small>[Mois]</small><b>[JJ]</b></span><span><strong>Atelier en ligne : poser tes intentions</strong><small>[Heure] · visio · 1 h 30</small></span><a class="btn btn-line btn-sm" href="#">M’inscrire</a></article>
+        <article class="event"><span class="event-date"><small>[Mois]</small><b>[JJ]</b></span><span><strong>Session collective : questions-réponses avec Emma</strong><small>[Heure] · visio · 1 h</small></span><a class="btn btn-line btn-sm" href="#">M’inscrire</a></article>
+        <article class="event"><span class="event-date"><small>[Mois]</small><b>[JJ]</b></span><span><strong>Rencontre du Cercle</strong><small>[Lieu à définir] · [Heure]</small></span><a class="btn btn-line btn-sm" href="#">M’inscrire</a></article>
+      </div>
+    </section>
+
+    <section data-panel-id="journal" hidden>
+      <div class="journal-soon">
+        <span class="shape oval" aria-hidden="true" style="width:200px;height:120px;background:#895303;left:-50px;bottom:-30px"></span>
+        <span class="shape circle" aria-hidden="true" style="width:90px;background:#CDAF62;right:40px;top:30px;opacity:.8"></span>
+        <span class="eyebrow">Bientôt</span>
+        <h1>Ton journal <em>d’alignement</em></h1>
+        <p>Un espace personnel pour consigner tes intentions, tes objectifs et tes bilans. Privé par défaut : toi seule y as accès.</p>
+        <a class="btn btn-dore btn-sm" href="#">Me prévenir à l’ouverture</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="js/data.js?v=20261128"></script>
+<script src="js/main.js?v=20261128"></script>
+</body>
+</html>
